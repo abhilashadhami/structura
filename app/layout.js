@@ -12,7 +12,7 @@ export const metadata = {
   },
   description: APP_DESCRIPTION,
   keywords: ["DSA visualizer", "collaborative whiteboard", "AI canvas", "algorithm visualization", "developer tools"],
-  authors: [{ name: "Yuvraj Singh" }],
+  authors: [{ name: "Abhilasha Dhami" }],
   openGraph: {
     title: APP_NAME,
     description: APP_DESCRIPTION,

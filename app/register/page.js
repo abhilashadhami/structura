@@ -198,7 +198,7 @@ export default function RegisterPage() {
                   id="reg-name"
                   type="text"
                   className="input"
-                  placeholder="Yuvraj Singh"
+                  placeholder="Abhilasha Dhami"
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
                   style={{ paddingLeft: 36 }}

@@ -164,4 +164,4 @@ CMD ["node", "server.js"]
 
 ## 📄 License
 
-MIT © Yuvraj Singh
+MIT © Abhilasha Dhami
